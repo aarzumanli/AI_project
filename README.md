@@ -5,8 +5,8 @@
 <br/>
 <br/>
 
-![Stage](https://img.shields.io/badge/Stage-1-7C3AED?style=for-the-badge&labelColor=0D0B14)
-![Status](https://img.shields.io/badge/Status-In%20Progress-A78BFA?style=for-the-badge&labelColor=0D0B14)
+![Stage](https://img.shields.io/badge/Stage-3-7C3AED?style=for-the-badge&labelColor=0D0B14)
+![Status](https://img.shields.io/badge/Status-Final%20Submission-A78BFA?style=for-the-badge&labelColor=0D0B14)
 ![Team](https://img.shields.io/badge/Team-7%20Members-7C3AED?style=for-the-badge&labelColor=0D0B14)
 ![Content](https://img.shields.io/badge/Content-Markdown-FFFFFF?style=for-the-badge&labelColor=0D0B14)
 ![Video](https://img.shields.io/badge/Video-Not%20Started-4C1D95?style=for-the-badge&labelColor=0D0B14)
@@ -20,7 +20,7 @@
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 > [!NOTE]
-> **Project status:** Stage 1 work in progress. Update this README as deliverables are reviewed and completed.
+> **Project status:** Stage 3 final submission (28 Nov 2026). Stage 2 files have been replaced by the Stage 3 Visual Edition study guides and unified test bank in `content/`.
 
 ## 🟣 Project overview
 
